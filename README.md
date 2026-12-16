@@ -36,8 +36,6 @@ My background combines hands-on full-stack development with quality assurance an
 
 ## Featured Projects
 
-Explore my repositories on [github.com/TrigerDottot](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FTrigerDottot).
-
 | Project | What It Is | Key Architecture & Highlights | Stack | 
 | ----- | ----- | ----- | ----- | 
 | **AetherFiles** *(Active Focus)* | Encrypted Multi-Source Android File Manager | Hardware-backed `AES-256-GCM` vault with biometrics, incremental Room indexing, media/document reader, remote sync (SFTP, WebDAV, Google Drive, OneDrive), encrypted LAN P2P transfer (`mDNS`), DLNA server, and Glance widgets. | `Kotlin` `Jetpack Compose` `Material 3` `Room` `Android Keystore` `WorkManager` `OkHttp` | 
